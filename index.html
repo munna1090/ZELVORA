@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ZELVORA | Discover Your Colours</title>
+
+    <meta name="description"
+        content="Discover your personal colours and find outfits that complement your natural beauty with ZELVORA.">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Allura&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- =========================================
+     1. NAVIGATION BAR
+========================================= -->
+
+<header class="main-header">
+
+    <a href="#home" class="logo">ZELVORA</a>
+
+    <nav class="main-navigation">
+        <a href="#home">Home</a>
+        <a href="#women">Women</a>
+        <a href="#men">Men</a>
+        <a href="#collections">Collections</a>
+        <a href="#style-match" class="active-link">Style Match</a>
+    </nav>
+
+    <div class="header-actions">
+
+        <button type="button" class="header-action">
+            <span>⌕</span>
+            Search
+        </button>
+
+        <button type="button" class="header-action">
+            <span>♡</span>
+            Wishlist
+        </button>
+
+        <button type="button" id="cart-button" class="header-action">
+            <span>♧</span>
+            Cart (<span id="cart-count">0</span>)
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================
+     2. HERO BANNER
+========================================= -->
+
+
+<section class="hero" id="home">
+
+    <!-- Fashion portrait -->
+    <div class="hero-image">
+        <img
+            src="https://www.elahe.in/cdn/shop/files/376_ea3df8a1-2753-441b-a0ba-8b98c8675f0e_2048x.jpg?v=1728109653"
+            alt="Elegant burgundy Indian fashion portrait"
+        >
+    </div>
+
+    <!-- Hero content -->
+    <div class="hero-content">
+
+        <div class="hero-logo">
+            <svg class="lotus-icon" viewBox="0 0 120 65"
+                 xmlns="http://www.w3.org/2000/svg">
+                <g fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round"
+                   stroke-linejoin="round">
+                    <path d="M60 57 C35 48 40 25 60 5 C80 25 85 48 60 57Z"/>
+                    <path d="M60 57 C20 55 12 37 10 28 C32 28 49 40 60 57Z"/>
+                    <path d="M60 57 C100 55 108 37 110 28 C88 28 71 40 60 57Z"/>
+                    <path d="M60 57 C42 37 43 20 60 5"/>
+                    <path d="M60 57 C78 37 77 20 60 5"/>
+                </g>
+            </svg>
+
+            <h2>ZELVORA</h2>
+        </div>
+
+        <div class="hero-divider">
+            <span>✦</span>
+        </div>
+
+        <h1>
+            Discover Your <span class="script-text">Colour,</span>
+            Find Your <span class="script-text">Style.</span>
+        </h1>
+
+        <p class="hero-tagline">
+            Fashion that celebrates your individuality.
+        </p>
+
+        <a href="#style-match" class="hero-button">
+            Start Your Style Journey <span>→</span>
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     3. PERSONAL STYLE MATCH SECTION
+========================================= -->
+
+<main>
+
+<section id="style-match" class="style-match-section">
+
+    <div class="section-heading">
+
+        <h1>FIND YOUR COLOUR MATCH</h1>
+
+        <p>
+            Discover colours that complement your natural beauty.
+        </p>
+
+    </div>
+
+
+    <!-- =====================================
+         STEP 1: SKIN TONE
+    ====================================== -->
+
+    <div class="analysis-card">
+
+        <div class="step-heading">
+
+            <h2>Step 1: Choose Your Skin Tone</h2>
+
+            <p>
+                Select the shade closest to your skin tone.
+            </p>
+
+        </div>
+
+        <div class="skin-tone-container">
+
+            <button
+                type="button"
+                class="skin-tone-card"
+                data-skin="fair"
+                aria-label="Select fair skin tone"
+            >
+                <span class="skin-swatch"
+                    style="background-color:#F7D6BD">
+                </span>
+                <span>Fair</span>
+            </button>
+
+
+            <button
+                type="button"
+                class="skin-tone-card"
+                data-skin="light"
+                aria-label="Select light skin tone"
+            >
+                <span class="skin-swatch"
+                    style="background-color:#EEC1A3">
+                </span>
+                <span>Light</span>
+            </button>
+
+
+            <button
+                type="button"
+                class="skin-tone-card"
+                data-skin="medium"
+                aria-label="Select medium skin tone"
+            >
+                <span class="skin-swatch"
+                    style="background-color:#D99A6C">
+                </span>
+                <span>Medium</span>
+            </button>
+
+
+            <button
+                type="button"
+                class="skin-tone-card"
+                data-skin="olive"
+                aria-label="Select olive skin tone"
+            >
+                <span class="skin-swatch"
+                    style="background-color:#C58A59">
+                </span>
+                <span>Olive</span>
+            </button>
+
+
+            <button
+                type="button"
+                class="skin-tone-card"
+                data-skin="tan"
+                aria-label="Select tan skin tone"
+            >
+                <span class="skin-swatch"
+                    style="background-color:#A96C43">
+                </span>
+                <span>Tan</span>
+            </button>
+
+
+            <button
+                type="button"
+                class="skin-tone-card"
+                data-skin="deep"
+                aria-label="Select deep skin tone"
+            >
+                <span class="skin-swatch"
+                    style="background-color:#75402D">
+                </span>
+                <span>Deep</span>
+            </button>
+
+        </div>
+
+        <p
+            id="skin-selection-message"
+            class="selection-message"
+            aria-live="polite">
+        </p>
+
+    </div>
+
+
+    <!-- =====================================
+         STEP 2: COLOUR RECOMMENDATIONS
+    ====================================== -->
+
+    <div id="colour-results">
+
+        <!-- JavaScript displays recommended colours here -->
+
+    </div>
+
+
+    <!-- =====================================
+         STEP 3: OUTFIT CATEGORIES
+    ====================================== -->
+
+    <section id="outfit-categories" hidden>
+
+        <div class="step-heading">
+
+            <h2>Explore Your Style</h2>
+
+            <p>
+                Choose your favourite outfit category.
+            </p>
+
+        </div>
+
+       <div class="category-container">
+
+    <button type="button" class="outfit-category" data-category="western">
+        <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjcSHtM35YMzEF9KChLbN8JepIF3CPHnsKH4P9h2DWFg&s=10"
+            alt="Western fashion"
+        >
+        <h3>Western Wear</h3>
+    </button>
+
+    <button type="button" class="outfit-category" data-category="ethnic">
+        <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZbubrKcweaK-I-6f73Y3glidsXREdkQ-78EyYCyTrXA&s=10"
+            alt="Ethnic fashion"
+        >
+        <h3>Ethnic Wear</h3>
+    </button>
+
+    <button type="button" class="outfit-category" data-category="traditional">
+        <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGFaOBiNIkgt2sovIw9-ynIYQs0ohBQtKkwpIzYZuU7Q&s=10"
+            alt="Traditional fashion"
+        >
+        <h3>Traditional Wear</h3>
+    </button>
+
+    <button type="button" class="outfit-category" data-category="indo-western">
+        <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGTDPaCyKzfgrsjgJdJVQpF2vu9Ukz01FIps6DjMC57w&s"
+            alt="Indo-Western fashion"
+        >
+        <h3>Indo-Western Wear</h3>
+    </button>
+
+</div>
+    </section>
+
+
+    <!-- =====================================
+         STEP 4: MATCHING PRODUCTS
+    ====================================== -->
+
+    <section id="product-results">
+
+        <!-- JavaScript displays matching outfits here -->
+
+    </section>
+
+</section>
+
+</main>
+
+
+<!-- =========================================
+     4. SHOPPING CART PANEL
+========================================= -->
+
+<aside class="cart-panel" id="cart-panel">
+
+    <h2>Your Shopping Bag</h2>
+
+    <div id="cart-items">
+        <p>Your cart is empty.</p>
+    </div>
+
+    <div class="cart-summary">
+
+        <h3>
+            Total:
+            <span id="cart-total">₹0</span>
+        </h3>
+
+    </div>
+
+    <button type="button" id="close-cart">
+        Continue Shopping
+    </button>
+
+</aside>
+
+
+<!-- =========================================
+     5. FOOTER
+========================================= -->
+
+<footer class="main-footer">
+
+    <div class="footer-content">
+
+        <h2>ZELVORA</h2>
+
+        <p>
+            Discover your colours. Find your style.
+        </p>
+
+        <div class="footer-links">
+
+            <a href="#home">Home</a>
+            <a href="#style-match">Style Match</a>
+            <a href="#collections">Collections</a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 ZELVORA. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================
+     6. JAVASCRIPT
+========================================= -->
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
